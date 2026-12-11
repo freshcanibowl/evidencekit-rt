@@ -1,0 +1,8 @@
+# Scenario: UNAUTHORIZED_REQUEST — action without an armed window.
+{"t": 0,   "op": "execute",   "cmd": 1}
+{"t": 1,   "op": "revoke"}
+{"t": 2,   "op": "arm",       "window": 100}
+{"t": 3,   "op": "revoke"}
+{"t": 4,   "op": "execute",   "cmd": 2}
+{"t": 5,   "op": "arm",       "window": 100}
+{"t": 6,   "op": "execute",   "cmd": 3}

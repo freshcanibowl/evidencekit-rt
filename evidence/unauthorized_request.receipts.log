@@ -1,0 +1,7 @@
+{"decision":"DENY_REVOKED","t":0,"cmd":1,"exec_count":0}
+{"decision":"ACCEPT","t":1,"cmd":0,"exec_count":0}
+{"decision":"ACCEPT","t":2,"cmd":0,"exec_count":0}
+{"decision":"ACCEPT","t":3,"cmd":0,"exec_count":0}
+{"decision":"DENY_REVOKED","t":4,"cmd":2,"exec_count":0}
+{"decision":"ACCEPT","t":5,"cmd":0,"exec_count":0}
+{"decision":"ACCEPT","t":6,"cmd":3,"exec_count":1}

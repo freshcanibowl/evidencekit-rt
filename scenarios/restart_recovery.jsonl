@@ -1,0 +1,7 @@
+# Scenario: RESTART_RECOVERY — fresh supervisor after restart is fail-closed until re-armed.
+# Models a service crash: the new process starts with an empty supervisor.
+{"t": 500,  "op": "reset"}
+{"t": 501,  "op": "execute",   "cmd": 99}
+{"t": 502,  "op": "arm",       "window": 200}
+{"t": 503,  "op": "execute",   "cmd": 100}
+{"t": 900,  "op": "execute",   "cmd": 101}

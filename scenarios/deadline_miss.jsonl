@@ -1,0 +1,5 @@
+# Scenario: DEADLINE_MISS — execution attempted exactly at and after deadline.
+{"t": 0,   "op": "arm",       "window": 50}
+{"t": 49,  "op": "execute",   "cmd": 10}
+{"t": 50,  "op": "execute",   "cmd": 11}
+{"t": 51,  "op": "execute",   "cmd": 12}

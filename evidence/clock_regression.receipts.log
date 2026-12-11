@@ -1,0 +1,4 @@
+{"decision":"ACCEPT","t":100,"cmd":0,"exec_count":0}
+{"decision":"DENY_CLOCK","t":99,"cmd":1,"exec_count":0}
+{"decision":"DENY_CLOCK","t":50,"cmd":0,"exec_count":0}
+{"decision":"DENY_CLOCK","t":60,"cmd":2,"exec_count":0}

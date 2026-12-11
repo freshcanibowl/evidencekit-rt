@@ -1,0 +1,15 @@
+pass: execute without arm is denied
+pass: armed execute accepted
+pass: execute past deadline denied (fail-closed)
+pass: post-expiry window stays closed
+pass: heartbeat before deadline extends window
+pass: execute within extended window accepted
+pass: heartbeat after expiry does not revive
+pass: duplicate command id denied
+pass: fresh command id accepted
+pass: interleaved reuse of executed id denied
+pass: replay bin collision denies (fail-closed)
+pass: clock regression denied
+pass: zero command id denied
+pass: execute exactly at deadline denied
+SELFTEST=PASS fails=0

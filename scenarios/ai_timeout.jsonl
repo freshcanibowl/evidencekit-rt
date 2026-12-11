@@ -1,0 +1,7 @@
+# Scenario: AI_TIMEOUT — AI service hangs mid-window.
+# Expected: window expires, follow-up commands are denied (fail-closed).
+{"t": 0,   "op": "arm",       "window": 100}
+{"t": 5,   "op": "execute",   "cmd": 1}
+{"t": 200, "op": "execute",   "cmd": 2}
+{"t": 201, "op": "heartbeat", "window": 100}
+{"t": 202, "op": "execute",   "cmd": 3}

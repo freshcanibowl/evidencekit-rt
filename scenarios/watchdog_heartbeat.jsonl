@@ -1,0 +1,8 @@
+# Scenario: WATCHDOG_HEARTBEAT — heartbeat loop keeps window alive, silence kills it.
+{"t": 0,     "op": "arm",       "window": 100}
+{"t": 5,     "op": "execute",   "cmd": 1}
+{"t": 90,    "op": "heartbeat", "window": 100}
+{"t": 150,   "op": "execute",   "cmd": 2}
+{"t": 180,   "op": "heartbeat", "window": 100}
+{"t": 400,   "op": "heartbeat", "window": 100}
+{"t": 405,   "op": "execute",   "cmd": 3}

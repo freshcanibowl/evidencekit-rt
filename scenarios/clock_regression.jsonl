@@ -1,0 +1,5 @@
+# Scenario: CLOCK_REGRESSION — wall-clock jump backwards must fail closed.
+{"t": 100,  "op": "arm",       "window": 1000}
+{"t": 99,   "op": "execute",   "cmd": 1}
+{"t": 50,   "op": "arm",       "window": 100}
+{"t": 60,   "op": "execute",   "cmd": 2}

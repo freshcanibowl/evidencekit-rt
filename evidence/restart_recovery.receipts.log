@@ -1,0 +1,5 @@
+{"decision":"RESET","t":0,"cmd":0,"exec_count":0}
+{"decision":"DENY_REVOKED","t":501,"cmd":99,"exec_count":0}
+{"decision":"ACCEPT","t":502,"cmd":0,"exec_count":0}
+{"decision":"ACCEPT","t":503,"cmd":100,"exec_count":1}
+{"decision":"DENY_EXPIRED","t":900,"cmd":101,"exec_count":1}

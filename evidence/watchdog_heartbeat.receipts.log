@@ -1,0 +1,7 @@
+{"decision":"ACCEPT","t":0,"cmd":0,"exec_count":0}
+{"decision":"ACCEPT","t":5,"cmd":1,"exec_count":1}
+{"decision":"ACCEPT","t":90,"cmd":0,"exec_count":1}
+{"decision":"ACCEPT","t":150,"cmd":2,"exec_count":2}
+{"decision":"ACCEPT","t":180,"cmd":0,"exec_count":2}
+{"decision":"DENY_EXPIRED","t":400,"cmd":0,"exec_count":2}
+{"decision":"DENY_EXPIRED","t":405,"cmd":3,"exec_count":2}

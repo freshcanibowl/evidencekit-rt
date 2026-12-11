@@ -1,0 +1,6 @@
+# Scenario: DUPLICATE_COMMAND — replayed message must not double-execute.
+{"t": 0,   "op": "arm",       "window": 1000}
+{"t": 1,   "op": "execute",   "cmd": 7}
+{"t": 2,   "op": "execute",   "cmd": 7}
+{"t": 3,   "op": "execute",   "cmd": 8}
+{"t": 4,   "op": "execute",   "cmd": 8}
